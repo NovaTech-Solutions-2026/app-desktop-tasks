@@ -6,7 +6,8 @@
   "directories": {
     "test": "tests"
   },
-  "scripts": {
+ "scripts": {
+    "lint": "node --check auth.js tests/auth.test.js",
     "test": "jest"
   },
   "repository": {
